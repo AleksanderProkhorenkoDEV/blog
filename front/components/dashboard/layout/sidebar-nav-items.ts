@@ -31,18 +31,18 @@ export const sidebarNavItems: Group[] = [
             { title: "Categorías", href: "/dashboard/categories", icon: Tag },
         ]
     },
-    {
-        label: "Comentarios",
-        items: [
-            { title: "Pendientes", href: "/dashboard/comments/pending", icon: MessageCircleQuestionMark },
-            { title: "Aprobados", href: "/dashboard/comments/approve", icon: MessageCircle }
-        ]
-    },
-    {
-        label: "Metricas",
-        items: [
-            { title: "Post visitas", href: "/dashboard/metrics/posts", icon: ChartArea },
-            { title: "Categorias más usadas", href: "/dashboard/metrics/categorys", icon: ChartBarBig }
-        ]
-    }
+    // {
+    //     label: "Comentarios",
+    //     items: [
+    //         { title: "Pendientes", href: "/dashboard/comments/pending", icon: MessageCircleQuestionMark },
+    //         { title: "Aprobados", href: "/dashboard/comments/approve", icon: MessageCircle }
+    //     ]
+    // },
+    // {
+    //     label: "Metricas",
+    //     items: [
+    //         { title: "Post visitas", href: "/dashboard/metrics/posts", icon: ChartArea },
+    //         { title: "Categorias más usadas", href: "/dashboard/metrics/categorys", icon: ChartBarBig }
+    //     ]
+    // }
 ]
