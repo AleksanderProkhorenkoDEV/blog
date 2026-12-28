@@ -50,7 +50,10 @@ export const PostForm = ({ categories, authorId, post }: Props) => {
         formData.append('image', value)
 
         const result = await uploadImage(formData)
-        if (result.error) return
+        if (result.error) {
+            toast.error(result.error)
+            return
+        }
         setThumbnail(result.url!)
     }
 
