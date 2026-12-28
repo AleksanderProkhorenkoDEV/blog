@@ -30,6 +30,23 @@ export const getPosts = async (page: number = 1, limit: number = 10) => {
     return { posts, total, pages: Math.ceil(total / limit) }
 }
 
+export const getPostStats = async () => {
+    const [total, published, metrics] = await prisma.$transaction([
+        prisma.post.count(),
+        prisma.post.count({ where: { published: true } }),
+        prisma.postMetrics.aggregate({
+            _sum: { views: true, likes: true }
+        })
+    ])
+
+    return {
+        total,
+        published,
+        views: metrics._sum.views ?? 0,
+        likes: metrics._sum.likes ?? 0
+    }
+}
+
 export const getPostById = async (id: string) => {
     'use cache'
     cacheLife("days")
