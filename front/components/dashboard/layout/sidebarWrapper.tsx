@@ -9,7 +9,7 @@ export const SidebarWrapper = ({ children }: { children: React.ReactNode }) => {
     const [isOpen, setOpen] = useState<boolean>(true);
 
     return (
-        <main className={`h-svh grid grid-rows-[minmax(0,1fr)] ${isOpen ? "grid-cols-[300px_1fr]" : "grid-cols-[50px_1fr]"} transition-all duration-300 overflow-hidden`}>
+        <main className={`h-svh grid grid-rows-[minmax(0,1fr)] relative z-1 ${isOpen ? "grid-cols-[300px_1fr]" : "grid-cols-[50px_1fr]"} transition-all duration-300 overflow-hidden`}>
             <SideBar isOpen={isOpen} toggleOpen={() => setOpen(!isOpen)} />
 
             <article className="relative min-w-0 overflow-hidden">
