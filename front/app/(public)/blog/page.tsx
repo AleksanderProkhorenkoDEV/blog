@@ -14,7 +14,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
     const category = (await searchParams).category
 
     return (
-        <section className="flex flex-col gap-4">
+        <section className="flex flex-col gap-4 pb-8">
             <p className="text-primary mt-8">{"//"} todos los post</p>
             <h1 className={`${Konkhmer.className} text-2xl`}>Blog</h1>
             <p className="text-sm text-muted-foreground">Explorando ideas, exponiendo dudas y soluciones</p>
