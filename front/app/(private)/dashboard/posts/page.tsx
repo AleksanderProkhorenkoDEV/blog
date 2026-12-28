@@ -1,3 +1,4 @@
+import { PostStatsBadges, PostStatsBadgesSkeleton } from "@/components/dashboard/badgets/post-stats-badgets";
 import { TablePagination } from "../../../../components/dashboard/table/pagination/table-pagination";
 import { PublishedButtonWrapper } from "@/components/dashboard/post/button-published-wrapper";
 import { FloattingButton } from "../../../../components/floatting-button/floatting-button";
@@ -24,6 +25,9 @@ export default function PostPage() {
             <h1 className={`uppercase ${Konkhmer.className} text-xl text-left w-5xl max-2xl:w-3xl max-xl:w-xl max-lg:w-full`}>
                 Todos los post creados
             </h1>
+            <Suspense fallback={<PostStatsBadgesSkeleton />}>
+                <PostStatsBadges />
+            </Suspense>
             <Suspense fallback={<p>loading data....</p>}>
                 <PostsTable />
             </Suspense>
