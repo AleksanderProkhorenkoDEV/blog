@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${Montserrat.variable}`}>
-      <body>
+      <body className="relative z-1">
         <Suspense fallback={null}>
           <AuthBootstrap>
             {children}
